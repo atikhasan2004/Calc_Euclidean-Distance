@@ -1,0 +1,2 @@
+# Calc_Euclidean-Distance
+Calcalute eucidean distance : √(x1-x2)^2 + (y1-y2)^2
